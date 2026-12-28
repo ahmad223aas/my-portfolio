@@ -1,0 +1,535 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Muhammad Ahmad's Student Portfolio - Web Development and Cybersecurity">
+<title>Muhammad Ahmad | Professional Portfolio</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html {
+scroll-behavior: smooth;
+}
+body {
+font-family: Arial, sans-serif;
+background: #f5f7fb;
+color: #14243a;
+line-height: 1.7;
+}
+.container {
+width: 90%;
+max-width: 1100px;
+margin: auto;
+}
+/* Navigation */
+header {
+background: #0b1729;
+padding: 18px 0;
+position: sticky;
+top: 0;
+z-index: 100;
+}
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 15px;
+}
+.logo {
+color: white;
+font-size: 23px;
+font-weight: bold;
+text-decoration: none;
+}
+.logo span {
+color: #78a5ff;
+}
+nav ul {
+list-style: none;
+display: flex;
+gap: 22px;
+flex-wrap: wrap;
+}
+nav ul a {
+color: #d5deeb;
+text-decoration: none;
+font-size: 14px;
+transition: 0.3s;
+}
+nav ul a:hover {
+color: #78a5ff;
+}
+/* Hero Section */
+.hero {
+background: linear-gradient(120deg, #0b1729, #193b68);
+color: white;
+padding: 110px 0;
+}
+.tagline {
+color: #91b5ff;
+text-transform: uppercase;
+letter-spacing: 3px;
+font-size: 13px;
+font-weight: bold;
+}
+.hero h1 {
+font-size: 55px;
+line-height: 1.2;
+margin: 18px 0;
+}
+.hero h1 span {
+color: #8fb2ff;
+}
+.hero p {
+max-width: 680px;
+color: #d0dbea;
+font-size: 18px;
+margin-bottom: 30px;
+}
+.btn {
+display: inline-block;
+background: #ffffff;
+color: #10213a;
+padding: 13px 25px;
+border-radius: 6px;
+text-decoration: none;
+font-weight: bold;
+transition: 0.3s;
+}
+.btn:hover {
+background: #dce8ff;
+transform: translateY(-3px);
+}
+/* General Sections */
+section {
+padding: 75px 0;
+scroll-margin-top: 75px;
+}
+.section-title {
+font-size: 32px;
+margin-bottom: 10px;
+color: #14243a;
+}
+.section-description {
+color: #64748b;
+margin-bottom: 30px;
+}
+.panel {
+background: white;
+padding: 30px;
+border-radius: 12px;
+border: 1px solid #e5eaf2;
+box-shadow: 0 10px 30px rgba(20,36,58,0.05);
+}
+.about-text {
+color: #53647b;
+margin-bottom: 15px;
+text-align: justify;
+}
+/* About Details */
+.details {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 15px;
+margin-top: 25px;
+}
+.detail {
+background: #f3f6fc;
+padding: 17px;
+border-radius: 8px;
+}
+.detail small {
+color: #718096;
+display: block;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+.detail strong {
+color: #20334e;
+}
+/* Cards */
+.cards {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 22px;
+}
+.card {
+background: white;
+padding: 27px;
+border-radius: 12px;
+border: 1px solid #e5eaf2;
+box-shadow: 0 8px 25px rgba(20,36,58,0.04);
+transition: 0.3s;
+}
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 15px 30px rgba(20,36,58,0.09);
+}
+.card h3 {
+color: #1b2e49;
+margin-bottom: 10px;
+}
+.card p {
+color: #64748b;
+font-size: 14px;
+}
+.number {
+color: #2563eb;
+font-size: 26px;
+font-weight: bold;
+margin-bottom: 12px;
+}
+.status {
+display: inline-block;
+margin-top: 15px;
+background: #eaf1ff;
+color: #315caa;
+padding: 5px 12px;
+border-radius: 20px;
+font-size: 12px;
+}
+/* Cybersecurity Section */
+.cyber-box {
+background: white;
+padding: 30px;
+border-radius: 12px;
+border: 1px solid #e5eaf2;
+box-shadow: 0 10px 30px rgba(20,36,58,0.05);
+}
+.cyber-topic {
+margin-bottom: 27px;
+padding-bottom: 20px;
+border-bottom: 1px solid #e5eaf2;
+}
+.cyber-topic:last-child {
+border-bottom: none;
+margin-bottom: 0;
+padding-bottom: 0;
+}
+.cyber-topic h3 {
+color: #193b68;
+margin-bottom: 10px;
+}
+.cyber-topic p {
+color: #53647b;
+text-align: justify;
+}
+/* Contact */
+.contact {
+background: #10213a;
+color: white;
+padding: 40px;
+border-radius: 12px;
+}
+.contact h2 {
+font-size: 30px;
+}
+.contact p {
+color: #c7d4e6;
+margin-top: 12px;
+}
+/* Footer */
+footer {
+background: #0b1729;
+color: #aab8ca;
+text-align: center;
+padding: 23px;
+font-size: 14px;
+}
+/* Responsive Design */
+@media (max-width: 650px) {
+nav {
+flex-direction: column;
+}
+nav ul {
+justify-content: center;
+gap: 13px;
+}
+.hero {
+padding: 75px 0;
+}
+.hero h1 {
+font-size: 39px;
+}
+.hero p {
+font-size: 16px;
+}
+.cards,
+.details {
+grid-template-columns: 1fr;
+}
+section {
+padding: 50px 0;
+}
+.panel,
+.cyber-box,
+.contact {
+padding: 22px;
+}
+}
+</style>
+</head>
+<body>
+<!-- Navigation -->
+<header>
+<div class="container">
+<nav>
+<a href="#home" class="logo">
+Muhammad <span>Ahmad.</span>
+</a>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#cybersecurity">Cybersecurity</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<!-- Hero Section -->
+<div class="hero" id="home">
+<div class="container">
+<div class="tagline">Student Portfolio</div>
+<h1>
+Hello, I'm<br>
+<span>Muhammad Ahmad.</span>
+</h1>
+<p>
+A university student building a foundation in web
+development and cybersecurity. I enjoy learning
+about modern technology, creating websites, and
+understanding how digital information can be protected.
+</p>
+<a href="#projects" class="btn">Explore My Work</a>
+</div>
+</div>
+<main class="container">
+<!-- About Section -->
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<p class="section-description">
+Learn more about my education, interests, and goals.
+</p>
+<div class="panel">
+<p class="about-text">
+I am Muhammad Ahmad, a student at Air University,
+Bahu Campus, Shorkot Cantt. I am interested in
+modern technology, computer science, and digital
+innovation. I enjoy learning new concepts and
+improving my knowledge through practical activities.
+</p>
+<p class="about-text">
+My current learning interests include HTML, CSS,
+web development, and cybersecurity awareness.
+I believe that technology provides many opportunities
+for creativity, education, and professional growth.
+</p>
+<p class="about-text">
+My goal is to develop strong technical skills,
+create useful digital projects, and understand
+how technology can be used safely and responsibly.
+</p>
+<div class="details">
+<div class="detail">
+<small>Education</small>
+<strong>Air University, Bahu Campus</strong>
+</div>
+<div class="detail">
+<small>Location</small>
+<strong>Shorkot Cantt</strong>
+</div>
+<div class="detail">
+<small>Learning Focus</small>
+<strong>Web Development</strong>
+</div>
+<div class="detail">
+<small>Interest</small>
+<strong>Cybersecurity</strong>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section id="skills">
+<h2 class="section-title">Skills &amp; Learning</h2>
+<p class="section-description">
+Areas of technology I am currently studying and practicing.
+</p>
+<div class="cards">
+<div class="card">
+<div class="number">&lt;/&gt;</div>
+<h3>HTML &amp; CSS</h3>
+<p>
+Learning to create website structures,
+layouts, and responsive designs using
+HTML and CSS.
+</p>
+<span class="status">Currently Learning</span>
+</div>
+<div class="card">
+<div class="number">01</div>
+<h3>Cybersecurity Basics</h3>
+<p>
+Exploring online safety, common digital
+threats, and basic security practices.
+</p>
+<span class="status">Currently Learning</span>
+</div>
+<div class="card">
+<div class="number">Aa</div>
+<h3>Digital Awareness</h3>
+<p>
+Learning responsible technology use and
+ways to protect personal information.
+</p>
+<span class="status">Developing Knowledge</span>
+</div>
+<div class="card">
+<div class="number">02</div>
+<h3>Problem Solving</h3>
+<p>
+Practicing logical thinking and improving
+through academic and practical exercises.
+</p>
+<span class="status">Developing Knowledge</span>
+</div>
+</div>
+</section>
+<!-- Cybersecurity Awareness Section -->
+<section id="cybersecurity">
+<h2 class="section-title">Cybersecurity Awareness</h2>
+<p class="section-description">
+Understanding digital security and protecting
+ourselves from online threats.
+</p>
+<div class="cyber-box">
+<div class="cyber-topic">
+<h3>1. Introduction to Cybersecurity</h3>
+<p>
+Cybersecurity is the practice of protecting
+computers, networks, mobile devices, and
+personal information from digital attacks.
+In today's modern world, the internet plays
+an important role in education, communication,
+business, and daily activities. Cybersecurity
+helps keep our information safe and protects
+digital systems from unauthorized access.
+</p>
+</div>
+<div class="cyber-topic">
+<h3>2. Importance of Online Safety</h3>
+<p>
+Online safety is important for every internet
+user. People share personal information through
+websites, social media platforms, and online
+applications. Without proper security, this
+information may be exposed or misused. Users
+should avoid suspicious websites, protect
+their personal details, and think carefully
+before sharing information online.
+</p>
+</div>
+<div class="cyber-topic">
+<h3>3. Password Security and Account Protection</h3>
+<p>
+Password security is one of the basic elements
+of cybersecurity. A strong password should
+contain uppercase and lowercase letters,
+numbers, and special characters. Users should
+avoid using simple passwords or sharing them
+with others. Two-factor authentication adds
+another layer of protection to important
+online accounts.
+</p>
+</div>
+<div class="cyber-topic">
+<h3>4. Understanding Cyber Threats</h3>
+<p>
+Cyber threats include phishing, malware,
+identity theft, and unauthorized access to
+digital accounts. Phishing attacks often
+use fake emails or messages to trick people
+into revealing sensitive information.
+Learning about these threats helps users
+recognize suspicious activities and take
+appropriate steps to protect themselves.
+</p>
+</div>
+<div class="cyber-topic">
+<h3>5. My Interest in Cybersecurity</h3>
+<p>
+As a university student, I am interested in
+learning about cybersecurity and modern
+technologies. I want to improve my knowledge
+of digital safety, website security, and
+responsible internet use. My goal is to
+develop practical skills, understand common
+security challenges, and use technology
+in a safe and responsible way.
+</p>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section id="projects">
+<h2 class="section-title">My Projects</h2>
+<p class="section-description">
+Personal and academic learning projects.
+</p>
+<div class="cards">
+<div class="card">
+<div class="number">01</div>
+<h3>Cybersecurity Awareness Webpage</h3>
+<p>
+A learning project introducing basic
+cybersecurity concepts, online safety,
+password protection, and digital awareness.
+</p>
+<span class="status">Learning Project</span>
+</div>
+<div class="card">
+<div class="number">02</div>
+<h3>Personal Portfolio Website</h3>
+<p>
+A personal website created to practice HTML,
+CSS, responsive layouts, and professional
+website organization.
+</p>
+<span class="status">Learning Project</span>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section id="contact">
+<div class="contact">
+<h2>Let's Connect</h2>
+<p>
+Thank you for visiting my professional portfolio.
+I am interested in learning, improving my technical
+skills, and connecting with people who share an
+interest in technology and cybersecurity.
+</p>
+<p>
+I look forward to exploring new opportunities
+and gaining more knowledge in the digital world.
+</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer>
+<p>
+&copy; 2026 Muhammad Ahmad.
+All Rights Reserved.
+</p>
+</footer>
+</body>
+</html>
